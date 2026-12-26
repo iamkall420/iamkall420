@@ -1,10 +1,10 @@
-# Kall
+# Xyvara Labs
 
 ### AI · Apps · Automation
 
-I build practical tools that turn ideas into working products — AI workflows, Android apps, bots, and web experiences.
+Building practical tools that turn ideas into working products — AI workflows, Android apps, bots, and web experiences.
 
-## What I build
+## What we build
 
 - **AI automation** — workflows, bots, and content pipelines
 - **Android apps** — small, focused utilities that solve real problems
@@ -18,7 +18,7 @@ I build practical tools that turn ideas into working products — AI workflows, 
 | [**Snake Game**](https://iamkall420.github.io/snake-game/) | A polished, playable browser game |
 | [**Mini Akinator**](https://github.com/iamkall420/mini-akinator-game) | A small guessing game inspired by Akinator |
 
-## Tech I work with
+## Tech
 
 `Python` · `JavaScript` · `HTML/CSS` · `Android` · `GitHub Actions` · `AI APIs` · `Telegram Bots` · `Vercel`
 
