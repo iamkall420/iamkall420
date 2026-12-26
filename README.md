@@ -39,22 +39,22 @@ Xyvara Labs is an independent product studio crafting intelligent software with 
 
 ## Featured Work
 
-### 📱 [Bajao Phone Finder](https://github.com/iamkall420/bajao-phone-finder)
+### 📱 [Bajao Phone Finder](https://github.com/xyvara/bajao-phone-finder)
 A premium Android utility that locates and rings a silent phone instantly — engineered with seamless in-app updates.
 
-### 🐍 [Snake Game](https://iamkall420.github.io/snake-game/)
+### 🐍 [Snake Game](https://xyvara.github.io/snake-game/)
 A sleek, modern reimagining of the timeless Snake experience, crafted for the browser.
 
-### 🔮 [Mini Akinator](https://github.com/iamkall420/mini-akinator-game)
+### 🔮 [Mini Akinator](https://github.com/xyvara/mini-akinator-game)
 An intelligent guessing-game experience inspired by Akinator.
 
 <div align="center">
 
-[![Download APK](https://img.shields.io/badge/Download-APK-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/iamkall420/bajao-phone-finder/releases/latest)
-[![Play Snake](https://img.shields.io/badge/Play-Snake-FF4081?style=for-the-badge&logo=javascript&logoColor=white)](https://iamkall420.github.io/snake-game/)
+[![Download APK](https://img.shields.io/badge/Download-APK-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xyvara/bajao-phone-finder/releases/latest)
+[![Play Snake](https://img.shields.io/badge/Play-Snake-FF4081?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/snake-game/)
 [![Play Chaos Snake](https://img.shields.io/badge/Play-Chaos%20Snake-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://chaos-snake.vercel.app)
-[![Try QR Studio](https://img.shields.io/badge/Try-QR%20Studio-22d3ee?style=for-the-badge&logo=vercel&logoColor=white)](https://qr-studio-iamkall420.vercel.app)
-[![Visit Website](https://img.shields.io/badge/Visit-Website-2962FF?style=for-the-badge&logo=vercel&logoColor=white)](https://xyvara-labs-iamkall420.vercel.app)
+[![Try QR Studio](https://img.shields.io/badge/Try-QR%20Studio-22d3ee?style=for-the-badge&logo=vercel&logoColor=white)](https://qr-studio-xyvara.vercel.app)
+[![Visit Website](https://img.shields.io/badge/Visit-Website-2962FF?style=for-the-badge&logo=vercel&logoColor=white)](https://xyvara-labs-xyvara.vercel.app)
 
 </div>
 
@@ -65,8 +65,8 @@ Try the latest Xyvara Labs products directly in your browser — no install need
 | Product | What it is | Live link |
 |---|---|---|
 | 🐍 **Chaos Snake** | A fast, neon arcade take on Snake | [chaos-snake.vercel.app](https://chaos-snake.vercel.app) |
-| 🌐 **Xyvara Labs Website** | The studio home — products, expertise and contact | [xyvara-labs-iamkall420.vercel.app](https://xyvara-labs-iamkall420.vercel.app) |
-| 🔳 **QR Studio** | Create and customise QR codes in seconds | [qr-studio-iamkall420.vercel.app](https://qr-studio-iamkall420.vercel.app) |
+| 🌐 **Xyvara Labs Website** | The studio home — products, expertise and contact | [xyvara-labs-xyvara.vercel.app](https://xyvara-labs-xyvara.vercel.app) |
+| 🔳 **QR Studio** | Create and customise QR codes in seconds | [qr-studio-xyvara.vercel.app](https://qr-studio-xyvara.vercel.app) |
 
 <!-- DAILY:START -->
 ## 🌅 Daily at Xyvara Labs
@@ -124,27 +124,27 @@ it's a community game.
 
 **Your move — click one:**
 
-**a2:** [a3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Ca2a3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [a4](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Ca2a4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**a2:** [a3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Ca2a3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [a4](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Ca2a4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-**b1:** [Na3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cb1a3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [Nc3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cb1c3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**b1:** [Na3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cb1a3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [Nc3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cb1c3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-**b2:** [b3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cb2b3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [b4](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cb2b4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**b2:** [b3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cb2b3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [b4](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cb2b4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-**c2:** [c3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cc2c3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [c4](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cc2c4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**c2:** [c3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cc2c3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [c4](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cc2c4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-**d2:** [d3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cd2d3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [d4](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cd2d4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**d2:** [d3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cd2d3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [d4](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cd2d4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-**e2:** [e3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Ce2e3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [e4](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Ce2e4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**e2:** [e3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Ce2e3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [e4](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Ce2e4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-**f2:** [f3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cf2f3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [f4](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cf2f4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**f2:** [f3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cf2f3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [f4](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cf2f4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-**g1:** [Nf3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cg1f3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [Nh3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cg1h3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**g1:** [Nf3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cg1f3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [Nh3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cg1h3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-**g2:** [g3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cg2g3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [g4](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Cg2g4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**g2:** [g3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cg2g3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [g4](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Cg2g4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-**h2:** [h3](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Ch2h3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [h4](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cmove%7Ch2h4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+**h2:** [h3](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Ch2h3&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.) · [h4](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cmove%7Ch2h4&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 
-[↺ Start a new game](https://github.com/iamkall420/iamkall420/issues/new?title=chess%7Cnew&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
+[↺ Start a new game](https://github.com/xyvara/xyvara/issues/new?title=chess%7Cnew&body=Just%20press%20%2A%2ASubmit%20new%20issue%2A%2A%20%E2%80%94%20do%20not%20edit%20the%20title.%20The%20bot%20replies%20automatically%2C%20then%20refresh%20the%20profile%20page.)
 <!-- CHESS:END -->
 
 ---
@@ -154,9 +154,9 @@ it's a community game.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iamkall420/iamkall420/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iamkall420/iamkall420/output/github-snake.svg">
-  <img alt="Xyvara Labs contribution snake" src="https://raw.githubusercontent.com/iamkall420/iamkall420/output/github-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xyvara/xyvara/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xyvara/xyvara/output/github-snake.svg">
+  <img alt="Xyvara Labs contribution snake" src="https://raw.githubusercontent.com/xyvara/xyvara/output/github-snake.svg">
 </picture>
 
 </div>
@@ -167,16 +167,16 @@ it's a community game.
 
 <div align="center">
 
-![Xyvara Labs GitHub stats](https://github-stats-extended.vercel.app/api?username=iamkall420&show_icons=true&hide_border=true&bg_color=0b1226&title_color=22d3ee&text_color=22d3ee&icon_color=7c3aed)
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=iamkall420&layout=compact&hide_border=true&bg_color=0b1226&title_color=22d3ee&text_color=22d3ee&icon_color=7c3aed)
+![Xyvara Labs GitHub stats](https://github-stats-extended.vercel.app/api?username=xyvara&show_icons=true&hide_border=true&bg_color=0b1226&title_color=22d3ee&text_color=22d3ee&icon_color=7c3aed)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=xyvara&layout=compact&hide_border=true&bg_color=0b1226&title_color=22d3ee&text_color=22d3ee&icon_color=7c3aed)
 
-![GitHub contribution streak](https://streak-stats.demolab.com/?user=iamkall420&hide_border=true&background=0B1226&stroke=7C3AED&ring=22D3EE&fire=7C3AED&currStreakNum=22D3EE&sideNums=22D3EE&currStreakLabel=22D3EE&sideLabels=22D3EE&dates=22D3EE)
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=xyvara&hide_border=true&background=0B1226&stroke=7C3AED&ring=22D3EE&fire=7C3AED&currStreakNum=22D3EE&sideNums=22D3EE&currStreakLabel=22D3EE&sideLabels=22D3EE&dates=22D3EE)
 
 ### 🏆 Trophies
 
-![GitHub profile trophies](https://github-trophies.vercel.app/?username=iamkall420&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=15)
+![GitHub profile trophies](https://github-trophies.vercel.app/?username=xyvara&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=15)
 
-![Profile views](https://komarev.com/ghpvc/?username=iamkall420&color=7c3aed&style=flat-square&label=Profile+Views)
+![Profile views](https://komarev.com/ghpvc/?username=xyvara&color=7c3aed&style=flat-square&label=Profile+Views)
 
 </div>
 
