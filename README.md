@@ -39,8 +39,8 @@ Xyvara Labs is an independent product studio crafting intelligent software with 
 
 ## Featured Work
 
-### 📱 [Bajao Phone Finder](https://github.com/xyvara/bajao-phone-finder)
-A premium Android utility that locates and rings a silent phone instantly — engineered with seamless in-app updates.
+### ♟️ [Xyvara Chess](https://xyvara-chess.vercel.app)
+A luxury 3D chess set in your browser — polished ivory and black lacquer Staunton pieces against the Xyvara bot.
 
 ### 🐍 [Snake Game](https://xyvara.github.io/snake-game/)
 A sleek, modern reimagining of the timeless Snake experience, crafted for the browser.
@@ -50,10 +50,11 @@ An intelligent guessing-game experience inspired by Akinator.
 
 <div align="center">
 
-[![Download APK](https://img.shields.io/badge/Download-APK-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xyvara/bajao-phone-finder/releases/latest)
+[![Play Chess](https://img.shields.io/badge/Play-Chess-000000?style=for-the-badge&logo=lichess&logoColor=white)](https://xyvara-chess.vercel.app)
 [![Play Snake](https://img.shields.io/badge/Play-Snake-FF4081?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/snake-game/)
 [![Play Chaos Snake](https://img.shields.io/badge/Play-Chaos%20Snake-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://chaos-snake.vercel.app)
 [![Try QR Studio](https://img.shields.io/badge/Try-QR%20Studio-22d3ee?style=for-the-badge&logo=vercel&logoColor=white)](https://qr-studio-iamkall420.vercel.app)
+[![Play Mini Akinator](https://img.shields.io/badge/Play-Mini%20Akinator-9b59b6?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/mini-akinator-game/)
 [![Visit Website](https://img.shields.io/badge/Visit-Website-2962FF?style=for-the-badge&logo=vercel&logoColor=white)](https://xyvara-labs-iamkall420.vercel.app)
 
 </div>
