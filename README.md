@@ -42,8 +42,12 @@ Xyvara Labs is an independent product studio crafting intelligent software with 
 ### ♟️ [Xyvara Chess](https://xyvara-chess.vercel.app)
 A luxury 3D chess set in your browser — polished ivory and black lacquer Staunton pieces against the Xyvara bot.
 
+[![Play Chess](https://img.shields.io/badge/Play-Chess-000000?style=for-the-badge&logo=lichess&logoColor=white)](https://xyvara-chess.vercel.app)
+
 ### 🐍 [Snake Game](https://xyvara.github.io/snake-game/)
 A sleek, modern reimagining of the timeless Snake experience, crafted for the browser.
+
+[![Play Snake](https://img.shields.io/badge/Play-Snake-FF4081?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/snake-game/) [![Play Chaos Snake](https://img.shields.io/badge/Play-Chaos%20Snake-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://chaos-snake.vercel.app)
 
 ### 🔮 [Mini Akinator](https://github.com/xyvara/mini-akinator-game)
 An intelligent guessing-game experience inspired by Akinator.
