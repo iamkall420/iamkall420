@@ -53,8 +53,8 @@ An intelligent guessing-game experience inspired by Akinator.
 [![Download APK](https://img.shields.io/badge/Download-APK-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/xyvara/bajao-phone-finder/releases/latest)
 [![Play Snake](https://img.shields.io/badge/Play-Snake-FF4081?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/snake-game/)
 [![Play Chaos Snake](https://img.shields.io/badge/Play-Chaos%20Snake-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://chaos-snake.vercel.app)
-[![Try QR Studio](https://img.shields.io/badge/Try-QR%20Studio-22d3ee?style=for-the-badge&logo=vercel&logoColor=white)](https://qr-studio-xyvara.vercel.app)
-[![Visit Website](https://img.shields.io/badge/Visit-Website-2962FF?style=for-the-badge&logo=vercel&logoColor=white)](https://xyvara-labs-xyvara.vercel.app)
+[![Try QR Studio](https://img.shields.io/badge/Try-QR%20Studio-22d3ee?style=for-the-badge&logo=vercel&logoColor=white)](https://qr-studio-iamkall420.vercel.app)
+[![Visit Website](https://img.shields.io/badge/Visit-Website-2962FF?style=for-the-badge&logo=vercel&logoColor=white)](https://xyvara-labs-iamkall420.vercel.app)
 
 </div>
 
@@ -65,8 +65,8 @@ Try the latest Xyvara Labs products directly in your browser — no install need
 | Product | What it is | Live link |
 |---|---|---|
 | 🐍 **Chaos Snake** | A fast, neon arcade take on Snake | [chaos-snake.vercel.app](https://chaos-snake.vercel.app) |
-| 🌐 **Xyvara Labs Website** | The studio home — products, expertise and contact | [xyvara-labs-xyvara.vercel.app](https://xyvara-labs-xyvara.vercel.app) |
-| 🔳 **QR Studio** | Create and customise QR codes in seconds | [qr-studio-xyvara.vercel.app](https://qr-studio-xyvara.vercel.app) |
+| 🌐 **Xyvara Labs Website** | The studio home — products, expertise and contact | [xyvara-labs-iamkall420.vercel.app](https://xyvara-labs-iamkall420.vercel.app) |
+| 🔳 **QR Studio** | Create and customise QR codes in seconds | [qr-studio-iamkall420.vercel.app](https://qr-studio-iamkall420.vercel.app) |
 
 <!-- DAILY:START -->
 ## 🌅 Daily at Xyvara Labs
