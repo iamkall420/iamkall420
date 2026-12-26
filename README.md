@@ -52,16 +52,7 @@ A sleek, modern reimagining of the timeless Snake experience, crafted for the br
 ### 🔮 [Mini Akinator](https://github.com/xyvara/mini-akinator-game)
 An intelligent guessing-game experience inspired by Akinator.
 
-<div align="center">
-
-[![Play Chess](https://img.shields.io/badge/Play-Chess-000000?style=for-the-badge&logo=lichess&logoColor=white)](https://xyvara-chess.vercel.app)
-[![Play Snake](https://img.shields.io/badge/Play-Snake-FF4081?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/snake-game/)
-[![Play Chaos Snake](https://img.shields.io/badge/Play-Chaos%20Snake-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://chaos-snake.vercel.app)
-[![Try QR Studio](https://img.shields.io/badge/Try-QR%20Studio-22d3ee?style=for-the-badge&logo=vercel&logoColor=white)](https://qr-studio-iamkall420.vercel.app)
 [![Play Mini Akinator](https://img.shields.io/badge/Play-Mini%20Akinator-9b59b6?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/mini-akinator-game/)
-[![Visit Website](https://img.shields.io/badge/Visit-Website-2962FF?style=for-the-badge&logo=vercel&logoColor=white)](https://xyvara-labs-iamkall420.vercel.app)
-
-</div>
 
 ## 🚀 Live Products
 
