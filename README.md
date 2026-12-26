@@ -36,6 +36,23 @@ A sleek, modern reimagining of the timeless Snake experience, crafted for the br
 ### 🔮 [Mini Akinator](https://github.com/iamkall420/mini-akinator-game)
 An intelligent guessing-game experience inspired by Akinator.
 
+<!-- DAILY:START -->
+## 🌅 Daily at Xyvara Labs
+
+**Sunday, 27 December 2026 (IST)**
+
+### 🛠️ AI Tool of the Day: [Whisper](https://github.com/openai/whisper)
+
+Robust speech recognition trained on 680k hours of audio.
+
+> "The only way to do great work is to love what you do."
+> — *Steve Jobs*
+
+<sub>Updated automatically every day by [`daily/update.py`](daily/update.py) — real tools, real links, no filler.</sub>
+<!-- DAILY:END -->
+
+---
+
 <!-- CHESS:START -->
 ## ♟️ Play Chess Against the Bot
 
