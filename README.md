@@ -54,6 +54,11 @@ An intelligent guessing-game experience inspired by Akinator.
 
 [![Play Mini Akinator](https://img.shields.io/badge/Play-Mini%20Akinator-9b59b6?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/mini-akinator-game/)
 
+### 🧱 [Gravity Breaker](https://xyvara-breakout.vercel.app)
+Neon Breakout with a gravity-flip twist — every 8 bricks, your paddle jumps to the ceiling. Chain combos up to x8.
+
+[![Play Gravity Breaker](https://img.shields.io/badge/Play-Gravity%20Breaker-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara-breakout.vercel.app)
+
 ## 🚀 Live Products
 
 Try the latest Xyvara Labs products directly in your browser — no install needed:
