@@ -88,6 +88,15 @@ Robust speech recognition trained on 680k hours of audio.
 <!-- CHESS:START -->
 ## ♟️ Play Chess Against the Bot
 
+<div align="center">
+
+[![♟️ Play Chess Live](https://img.shields.io/badge/%E2%99%9F%EF%B8%8F_Play_Chess-LIVE-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://xyvara-chess.vercel.app)
+
+**[▶ Play Chess vs the Bot — live in your browser, no login](https://xyvara-chess.vercel.app)**
+
+</div>
+
+
 You play **White**, the Xyvara bot replies as **Black** automatically.
 Click a move below, press **Submit new issue** (don't edit the title),
 wait a few seconds, then refresh this page. Anyone can make the next move —
