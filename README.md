@@ -12,6 +12,14 @@
 
 ---
 
+<div align="center">
+
+**Quick navigation:** [The Studio](#the-studio) · [Featured Work](#featured-work) · [Live Products](#-live-products) · [Play Chess](#%EF%B8%8F-play-chess-against-the-bot) · [Technology](#technology) · [Philosophy](#philosophy)
+
+</div>
+
+---
+
 ## The Studio
 
 Xyvara Labs is an independent product studio crafting intelligent software with a premium finish. Every product is designed with precision, engineered for performance, and built to solve a real problem beautifully.
