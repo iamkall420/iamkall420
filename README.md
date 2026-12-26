@@ -1,8 +1,12 @@
 <div align="center">
 
-# ✦ XYVARA LABS ✦
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1226,50:7c3aed,100:22d3ee&height=200&section=header&text=XYVARA%20LABS&fontSize=60&fontColor=ffffff" width="100%" alt="Xyvara Labs" />
 
-### Intelligent Products. Elegant Engineering.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=520&lines=Intelligent+Products.+Elegant+Engineering.;AI+%C2%B7+Android+Apps+%C2%B7+Automation;Welcome+to+Xyvara+Labs" alt="Intelligent Products. Elegant Engineering." />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,androidstudio,github,vercel,vscode,git,linux" alt="Tools" />
 
 **AI · Android Apps · Automation · Web Experiences**
 
@@ -43,6 +47,16 @@ A sleek, modern reimagining of the timeless Snake experience, crafted for the br
 
 ### 🔮 [Mini Akinator](https://github.com/iamkall420/mini-akinator-game)
 An intelligent guessing-game experience inspired by Akinator.
+
+<div align="center">
+
+[![Download APK](https://img.shields.io/badge/Download-APK-00C853?style=for-the-badge&logo=android&logoColor=white)](https://github.com/iamkall420/bajao-phone-finder/releases/latest)
+[![Play Snake](https://img.shields.io/badge/Play-Snake-FF4081?style=for-the-badge&logo=javascript&logoColor=white)](https://iamkall420.github.io/snake-game/)
+[![Play Chaos Snake](https://img.shields.io/badge/Play-Chaos%20Snake-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://chaos-snake.vercel.app)
+[![Try QR Studio](https://img.shields.io/badge/Try-QR%20Studio-22d3ee?style=for-the-badge&logo=vercel&logoColor=white)](https://qr-studio-iamkall420.vercel.app)
+[![Visit Website](https://img.shields.io/badge/Visit-Website-2962FF?style=for-the-badge&logo=vercel&logoColor=white)](https://xyvara-labs-iamkall420.vercel.app)
+
+</div>
 
 ## 🚀 Live Products
 
@@ -188,5 +202,11 @@ it's a community game.
 <div align="center">
 
 **XYVARA LABS** — *Where ideas become intelligent products.*
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:0b1226&height=120&section=footer" width="100%" alt="" />
 
 </div>
