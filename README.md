@@ -132,6 +132,43 @@ it's a community game.
 
 ---
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+![Xyvara Labs GitHub stats](https://github-stats-extended.vercel.app/api?username=iamkall420&show_icons=true&hide_border=true&bg_color=0b1226&title_color=22d3ee&text_color=22d3ee&icon_color=7c3aed)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=iamkall420&layout=compact&hide_border=true&bg_color=0b1226&title_color=22d3ee&text_color=22d3ee&icon_color=7c3aed)
+
+![GitHub contribution streak](https://streak-stats.demolab.com/?user=iamkall420&hide_border=true&background=0B1226&stroke=7C3AED&ring=22D3EE&fire=7C3AED&currStreakNum=22D3EE&sideNums=22D3EE&currStreakLabel=22D3EE&sideLabels=22D3EE&dates=22D3EE)
+
+### 🏆 Trophies
+
+![GitHub profile trophies](https://github-trophies.vercel.app/?username=iamkall420&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=15)
+
+![Profile views](https://komarev.com/ghpvc/?username=iamkall420&color=7c3aed&style=flat-square&label=Profile+Views)
+
+</div>
+
+---
+
+## 📈 Live Crypto Ticker
+
+<!-- TICKER:START -->
+
+| Asset | Price (USD) | 24h change |
+|---|---|---|
+| **BTC** · Bitcoin | $49,337.00 | ▼ -0.18% |
+| **ETH** · Ethereum | $1,574.86 | ▲ +0.06% |
+| **SOL** · Solana | $60.10 | ▼ -1.31% |
+
+<sub>🕒 Updated 27 Dec 2026, 02:50 AM IST · Source: [CoinGecko](https://www.coingecko.com) · auto-updated hourly by GitHub Actions</sub>
+
+<!-- TICKER:END -->
+
+<sub>Live BTC · ETH · SOL prices, refreshed by [`ticker/update.py`](ticker/update.py).</sub>
+
+---
+
 ## Technology
 
 `Python` · `JavaScript` · `HTML / CSS` · `Android` · `AI APIs` · `Telegram Bots` · `GitHub Actions` · `Vercel`
