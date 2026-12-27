@@ -24,6 +24,8 @@
 
 ---
 
+<a id="the-studio"></a>
+
 ## The Studio
 
 Xyvara Labs is an independent product studio crafting intelligent software with a premium finish. Every product is designed with precision, engineered for performance, and built to solve a real problem beautifully.
@@ -36,6 +38,8 @@ Xyvara Labs is an independent product studio crafting intelligent software with 
 | **Android Products** | Focused, polished apps with seamless update experiences |
 | **Automation** | Bots and systems that eliminate repetitive work |
 | **Web Experiences** | Fast, modern and interactive digital products |
+
+<a id="featured-work"></a>
 
 ## Featured Work
 
@@ -58,6 +62,8 @@ An intelligent guessing-game experience inspired by Akinator.
 Neon Breakout with a gravity-flip twist — every 8 bricks, your paddle jumps to the ceiling. Chain combos up to x8.
 
 [![Play Gravity Breaker](https://img.shields.io/badge/Play-Gravity%20Breaker-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara-breakout.vercel.app)
+
+<a id="live-products"></a>
 
 ## Live Products
 
@@ -142,9 +148,13 @@ Play against the Xyvara bot: [xyvara-chess.vercel.app](https://xyvara-chess.verc
 
 ---
 
+<a id="technology"></a>
+
 ## Technology
 
 `Python` · `JavaScript` · `HTML / CSS` · `Android` · `AI APIs` · `Telegram Bots` · `GitHub Actions` · `Vercel`
+
+<a id="philosophy"></a>
 
 ## Philosophy
 
