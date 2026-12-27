@@ -18,7 +18,7 @@
 
 <div align="center">
 
-**Quick navigation:** [The Studio](#the-studio) · [Featured Work](#featured-work) · [Live Products](#live-products) · [Technology](#technology) · [Philosophy](#philosophy)
+**Quick navigation:** [The Studio](https://github.com/xyvara/xyvara#the-studio) · [Featured Work](https://github.com/xyvara/xyvara#featured-work) · [Live Products](https://github.com/xyvara/xyvara#live-products) · [Technology](https://github.com/xyvara/xyvara#technology) · [Philosophy](https://github.com/xyvara/xyvara#philosophy)
 
 </div>
 
