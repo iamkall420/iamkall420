@@ -53,10 +53,10 @@ A sleek, modern reimagining of the timeless Snake experience, crafted for the br
 
 [![Play Snake](https://img.shields.io/badge/Play-Snake-FF4081?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/snake-game/) [![Play Chaos Snake](https://img.shields.io/badge/Play-Chaos%20Snake-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://chaos-snake.vercel.app)
 
-### 🔮 [Mini Akinator](https://github.com/xyvara/mini-akinator-game)
-An intelligent guessing-game experience inspired by Akinator.
+### 🧞 [MindReader X](https://github.com/xyvara/mini-akinator-game)
+Think of a character — the MindReader genie asks smart questions and guesses who it is.
 
-[![Play Mini Akinator](https://img.shields.io/badge/Play-Mini%20Akinator-9b59b6?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/mini-akinator-game/)
+[![Play MindReader X](https://img.shields.io/badge/Play-MindReader%20X-9b59b6?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/mini-akinator-game/)
 
 ### 🧱 [Gravity Breaker](https://xyvara-breakout.vercel.app)
 Neon Breakout with a gravity-flip twist — every 8 bricks, your paddle jumps to the ceiling. Chain combos up to x8.
