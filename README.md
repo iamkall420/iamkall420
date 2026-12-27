@@ -18,7 +18,7 @@
 
 <div align="center">
 
-**Quick navigation:** [The Studio](#the-studio) · [Featured Work](#featured-work) · [Live Products](#-live-products) · [Technology](#technology) · [Philosophy](#philosophy)
+**Quick navigation:** [The Studio](#the-studio) · [Featured Work](#featured-work) · [Live Products](#live-products) · [Technology](#technology) · [Philosophy](#philosophy)
 
 </div>
 
@@ -59,7 +59,7 @@ Neon Breakout with a gravity-flip twist — every 8 bricks, your paddle jumps to
 
 [![Play Gravity Breaker](https://img.shields.io/badge/Play-Gravity%20Breaker-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara-breakout.vercel.app)
 
-## 🚀 Live Products
+## Live Products
 
 Try the latest Xyvara Labs products directly in your browser — no install needed:
 
