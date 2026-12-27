@@ -66,8 +66,8 @@ Try the latest Xyvara Labs products directly in your browser — no install need
 | Product | What it is | Live link |
 |---|---|---|
 | 🐍 **Chaos Snake** | A fast, neon arcade take on Snake | [chaos-snake.vercel.app](https://chaos-snake.vercel.app) |
-| 🌐 **Xyvara Labs Website** | The studio home — products, expertise and contact | [xyvara-labs-iamkall420.vercel.app](https://xyvara-labs-iamkall420.vercel.app) |
-| 🔳 **QR Studio** | Create and customise QR codes in seconds | [qr-studio-iamkall420.vercel.app](https://qr-studio-iamkall420.vercel.app) |
+| 🌐 **Xyvara Labs Website** | The studio home — products, expertise and contact | [xyvara-labs.vercel.app](https://xyvara-labs.vercel.app) |
+| 🔳 **QR Studio** | Create and customise QR codes in seconds | [xyvara-qr.vercel.app](https://xyvara-qr.vercel.app) |
 
 <!-- DAILY:START -->
 ## 🌅 Daily at Xyvara Labs
