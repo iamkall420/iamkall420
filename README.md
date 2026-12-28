@@ -12,6 +12,8 @@
 
 *We transform bold ideas into refined, powerful digital products.*
 
+**👋 New here? We ship a new free tool or repo every day — follow [@xyvara](https://github.com/xyvara) so you catch tomorrow's drop.**
+
 </div>
 
 ---
