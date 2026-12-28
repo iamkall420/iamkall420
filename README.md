@@ -80,14 +80,14 @@ Try the latest Xyvara Labs products directly in your browser — no install need
 <!-- DAILY:START -->
 ## 🌅 Daily at Xyvara Labs
 
-**Sunday, 27 December 2026 (IST)**
+**Monday, 28 December 2026 (IST)**
 
-### 🛠️ AI Tool of the Day: [Whisper](https://github.com/openai/whisper)
+### 🛠️ AI Tool of the Day: [LangChain](https://github.com/langchain-ai/langchain)
 
-Robust speech recognition trained on 680k hours of audio.
+Build applications powered by large language models.
 
-> "The only way to do great work is to love what you do."
-> — *Steve Jobs*
+> "An investment in knowledge pays the best interest."
+> — *Benjamin Franklin*
 
 <sub>Updated automatically every day by [`daily/update.py`](daily/update.py) — real tools, real links, no filler.</sub>
 <!-- DAILY:END -->
