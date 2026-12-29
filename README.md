@@ -80,14 +80,14 @@ Try the latest Xyvara Labs products directly in your browser — no install need
 <!-- DAILY:START -->
 ## 🌅 Daily at Xyvara Labs
 
-**Tuesday, 29 December 2026 (IST)**
+**Wednesday, 30 December 2026 (IST)**
 
-### 🛠️ AI Tool of the Day: [LlamaIndex](https://github.com/run-llama/llama_index)
+### 🛠️ AI Tool of the Day: [AutoGen](https://github.com/microsoft/autogen)
 
-The data framework for connecting LLMs to your own data.
+A framework for building multi-agent AI applications.
 
-> "Code is like humor. When you have to explain it, it's bad."
-> — *Cory House*
+> "In order to be irreplaceable, one must always be different."
+> — *Coco Chanel*
 
 <sub>Updated automatically every day by [`daily/update.py`](daily/update.py) — real tools, real links, no filler.</sub>
 <!-- DAILY:END -->
