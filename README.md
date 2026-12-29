@@ -80,14 +80,14 @@ Try the latest Xyvara Labs products directly in your browser — no install need
 <!-- DAILY:START -->
 ## 🌅 Daily at Xyvara Labs
 
-**Monday, 28 December 2026 (IST)**
+**Tuesday, 29 December 2026 (IST)**
 
-### 🛠️ AI Tool of the Day: [LangChain](https://github.com/langchain-ai/langchain)
+### 🛠️ AI Tool of the Day: [LlamaIndex](https://github.com/run-llama/llama_index)
 
-Build applications powered by large language models.
+The data framework for connecting LLMs to your own data.
 
-> "An investment in knowledge pays the best interest."
-> — *Benjamin Franklin*
+> "Code is like humor. When you have to explain it, it's bad."
+> — *Cory House*
 
 <sub>Updated automatically every day by [`daily/update.py`](daily/update.py) — real tools, real links, no filler.</sub>
 <!-- DAILY:END -->
