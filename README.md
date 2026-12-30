@@ -138,11 +138,11 @@ Play against the Xyvara bot: [xyvara-chess.vercel.app](https://xyvara-chess.verc
 
 | Asset | Price (USD) | 24h change |
 |---|---|---|
-| **BTC** · Bitcoin | $47,903.00 | ▼ -1.39% |
-| **ETH** · Ethereum | $1,532.52 | ▼ -1.19% |
-| **SOL** · Solana | $58.89 | ▼ -0.57% |
+| **BTC** · Bitcoin | $48,164.00 | ▼ -1.73% |
+| **ETH** · Ethereum | $1,540.07 | ▼ -2.20% |
+| **SOL** · Solana | $59.49 | ▼ -0.77% |
 
-<sub>🕒 Updated 30 Dec 2026, 02:13 AM IST · Source: [CoinGecko](https://www.coingecko.com) · auto-updated hourly by GitHub Actions</sub>
+<sub>🕒 Updated 30 Dec 2026, 07:19 AM IST · Source: [CoinGecko](https://www.coingecko.com) · auto-updated hourly by GitHub Actions</sub>
 
 <!-- TICKER:END -->
 
