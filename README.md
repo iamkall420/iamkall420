@@ -80,14 +80,14 @@ Try the latest Xyvara Labs products directly in your browser — no install need
 <!-- DAILY:START -->
 ## 🌅 Daily at Xyvara Labs
 
-**Thursday, 31 December 2026 (IST)**
+**Friday, 01 January 2027 (IST)**
 
-### 🛠️ AI Tool of the Day: [CrewAI](https://github.com/crewAIInc/crewAI)
+### 🛠️ AI Tool of the Day: [browser-use](https://github.com/browser-use/browser-use)
 
-Orchestrate role-playing, autonomous AI agent crews.
+Let AI agents browse and act on the web.
 
-> "What we achieve inwardly will change outer reality."
-> — *Plutarch*
+> "Simplicity is the soul of efficiency."
+> — *Austin Freeman*
 
 <sub>Updated automatically every day by [`daily/update.py`](daily/update.py) — real tools, real links, no filler.</sub>
 <!-- DAILY:END -->
