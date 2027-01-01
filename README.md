@@ -1,175 +1,60 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1226,50:7c3aed,100:22d3ee&height=200&section=header&text=XYVARA%20LABS&fontSize=60&fontColor=ffffff" width="100%" alt="Xyvara Labs" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1226,50:7c3aed,100:22d3ee&height=180&section=header&text=XYVARA%20LABS&fontSize=58&fontColor=ffffff" width="100%" alt="Xyvara Labs" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=520&lines=Intelligent+Products.+Elegant+Engineering.;AI+%C2%B7+Android+Apps+%C2%B7+Automation;Welcome+to+Xyvara+Labs" alt="Intelligent Products. Elegant Engineering." />
+**Independent product studio — AI tools, Android apps and automation, shipped free.**
 
-<br/>
+[![Website](https://img.shields.io/badge/Website-xyvara--labs.vercel.app-7c3aed?style=for-the-badge)](https://xyvara-labs.vercel.app)
+[![Follow](https://img.shields.io/badge/Follow-%40xyvara-22d3ee?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xyvara)
 
-<img src="https://skillicons.dev/icons?i=python,js,html,css,androidstudio,github,vercel,vscode,git,linux" alt="Tools" />
-
-**AI · Android Apps · Automation · Web Experiences**
-
-*We transform bold ideas into refined, powerful digital products.*
-
-**👋 New here? We ship a new free tool or repo every day — follow [@xyvara](https://github.com/xyvara) so you catch tomorrow's drop.**
+<img src="https://komarev.com/ghpvc/?username=xyvara&color=7c3aed&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
 </div>
-
----
-
-<div align="center">
-
-**Quick navigation:** [The Studio](https://github.com/xyvara/xyvara#the-studio) · [Featured Work](https://github.com/xyvara/xyvara#featured-work) · [Live Products](https://github.com/xyvara/xyvara#live-products) · [Technology](https://github.com/xyvara/xyvara#technology) · [Philosophy](https://github.com/xyvara/xyvara#philosophy)
-
-</div>
-
----
-
-<a id="the-studio"></a>
-
-## The Studio
-
-Xyvara Labs is an independent product studio crafting intelligent software with a premium finish. Every product is designed with precision, engineered for performance, and built to solve a real problem beautifully.
-
-## Expertise
-
-| | |
-|---|---|
-| **Artificial Intelligence** | Intelligent workflows, AI-powered tools and content systems |
-| **Android Products** | Focused, polished apps with seamless update experiences |
-| **Automation** | Bots and systems that eliminate repetitive work |
-| **Web Experiences** | Fast, modern and interactive digital products |
-
-<a id="featured-work"></a>
 
 ## Featured Work
 
-### ♟️ [Xyvara Chess](https://xyvara-chess.vercel.app)
-A luxury 3D chess set in your browser — polished ivory and black lacquer Staunton pieces against the Xyvara bot.
+### [UNDERTEXT](https://github.com/xyvara/undertext) — see what your agent reads
+Paste a SKILL.md, README or issue and get a grade A–F. Reveals invisible Unicode payloads, hidden HTML text and Base64 blobs before your agent follows them. 100% in your browser.
 
-[![Play Chess](https://img.shields.io/badge/Play-Chess-000000?style=for-the-badge&logo=lichess&logoColor=white)](https://xyvara-chess.vercel.app)
+[![Try UNDERTEXT](https://img.shields.io/badge/Try-UNDERTEXT-0b1226?style=for-the-badge)](https://undertext-seven.vercel.app)
 
-### 🐍 [Snake Game](https://xyvara.github.io/snake-game/)
-A sleek, modern reimagining of the timeless Snake experience, crafted for the browser.
+### [PrefixTax](https://github.com/xyvara/prefix-tax) — catch what breaks your prompt cache
+One date or session id on line 1 and your whole prompt pays full price on every request. Paste a prompt, get the exact break line and the monthly saving.
 
-[![Play Snake](https://img.shields.io/badge/Play-Snake-FF4081?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/snake-game/) [![Play Chaos Snake](https://img.shields.io/badge/Play-Chaos%20Snake-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://chaos-snake.vercel.app)
+[![Try PrefixTax](https://img.shields.io/badge/Try-PrefixTax-0b1226?style=for-the-badge)](https://prefix-tax.vercel.app)
 
-### 🧞 [MindReader X](https://github.com/xyvara/mini-akinator-game)
-Think of a character — the MindReader genie asks smart questions and guesses who it is.
+### [MCP Config Audit](https://github.com/xyvara/mcp-config-audit) — grade your MCP config before it runs
+Paste a Claude Desktop, Cursor or VS Code MCP config and get an instant security grade A–F, with a sanitized copy. Nothing is uploaded.
 
-[![Play MindReader X](https://img.shields.io/badge/Play-MindReader%20X-9b59b6?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara.github.io/mini-akinator-game/)
+[![Try MCP Config Audit](https://img.shields.io/badge/Try-MCP%20Config%20Audit-0b1226?style=for-the-badge)](https://mcp-config-audit.vercel.app)
 
-### 🧱 [Gravity Breaker](https://xyvara-breakout.vercel.app)
-Neon Breakout with a gravity-flip twist — every 8 bricks, your paddle jumps to the ceiling. Chain combos up to x8.
+### [RenewScope](https://github.com/xyvara/renewscope) — find the subscriptions hiding in your statement
+Drop a bank statement CSV and see recurring charges, monthly burn, silent price hikes and trial conversions. No bank login, no upload.
 
-[![Play Gravity Breaker](https://img.shields.io/badge/Play-Gravity%20Breaker-7c3aed?style=for-the-badge&logo=javascript&logoColor=white)](https://xyvara-breakout.vercel.app)
+[![Try RenewScope](https://img.shields.io/badge/Try-RenewScope-0b1226?style=for-the-badge)](https://renewscope.vercel.app)
 
-<a id="live-products"></a>
+## Also Live
 
-## Live Products
+| Product | What it is |
+|---|---|
+| [Xyvara Chess](https://xyvara-chess.vercel.app) | Luxury 3D Staunton chess in the browser |
+| [Gravity Breaker](https://xyvara-breakout.vercel.app) | Breakout with levels, boss bricks and upgrades |
+| [MindReader X](https://xyvara.github.io/mini-akinator-game/) | Think of a character, the genie guesses it |
+| [Chaos Snake](https://chaos-snake.vercel.app) | Snake where the controls keep twisting |
+| [QR Studio](https://xyvara-qr.vercel.app) | Create and customise QR codes in seconds |
+| [ChatOrder Desk](https://chat-order-desk.vercel.app) | WhatsApp chat export to order and payment ledger |
+| [CI Burn](https://ci-burn.vercel.app) | Paste a GitHub Actions workflow, see the monthly burn |
 
-Try the latest Xyvara Labs products directly in your browser — no install needed:
+## The Studio
 
-| Product | What it is | Live link |
-|---|---|---|
-| 🐍 **Chaos Snake** | A fast, neon arcade take on Snake | [chaos-snake.vercel.app](https://chaos-snake.vercel.app) |
-| 🌐 **Xyvara Labs Website** | The studio home — products, expertise and contact | [xyvara-labs.vercel.app](https://xyvara-labs.vercel.app) |
-| 🔳 **QR Studio** | Create and customise QR codes in seconds | [xyvara-qr.vercel.app](https://xyvara-qr.vercel.app) |
+We ship a new free tool or repo every day. Paid tools made free where we can, real problems only, everything tested before it goes live.
 
-<!-- DAILY:START -->
-## 🌅 Daily at Xyvara Labs
-
-**Friday, 01 January 2027 (IST)**
-
-### 🛠️ AI Tool of the Day: [browser-use](https://github.com/browser-use/browser-use)
-
-Let AI agents browse and act on the web.
-
-> "Simplicity is the soul of efficiency."
-> — *Austin Freeman*
-
-<sub>Updated automatically every day by [`daily/update.py`](daily/update.py) — real tools, real links, no filler.</sub>
-<!-- DAILY:END -->
-
----
-
-<!-- CHESS:START -->
-## Chess
-
-Play against the Xyvara bot: [xyvara-chess.vercel.app](https://xyvara-chess.vercel.app)
-
-## 🐍 Contribution Snake
+`Python` · `JavaScript` · `HTML / CSS` · `Android` · `AI APIs` · `Automation` · `GitHub Actions` · `Vercel`
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xyvara/xyvara/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xyvara/xyvara/output/github-snake.svg">
-  <img alt="Xyvara Labs contribution snake" src="https://raw.githubusercontent.com/xyvara/xyvara/output/github-snake.svg">
-</picture>
+**XYVARA LABS** — *Design with intent. Build with precision. Ship with pride.*
 
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Xyvara Labs GitHub stats](https://github-stats-extended.vercel.app/api?username=xyvara&show_icons=true&hide_border=true&bg_color=0b1226&title_color=22d3ee&text_color=22d3ee&icon_color=7c3aed)
-![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=xyvara&layout=compact&hide_border=true&bg_color=0b1226&title_color=22d3ee&text_color=22d3ee&icon_color=7c3aed)
-
-![GitHub contribution streak](https://streak-stats.demolab.com/?user=xyvara&hide_border=true&background=0B1226&stroke=7C3AED&ring=22D3EE&fire=7C3AED&currStreakNum=22D3EE&sideNums=22D3EE&currStreakLabel=22D3EE&sideLabels=22D3EE&dates=22D3EE)
-
-### 🏆 Trophies
-
-![GitHub profile trophies](https://github-trophies.vercel.app/?username=xyvara&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=15)
-
-![Profile views](https://komarev.com/ghpvc/?username=xyvara&color=7c3aed&style=flat-square&label=Profile+Views)
-
-</div>
-
----
-
-## 📈 Live Crypto Ticker
-
-<!-- TICKER:START -->
-
-| Asset | Price (USD) | 24h change |
-|---|---|---|
-| **BTC** · Bitcoin | $49,282.00 | ▼ -3.53% |
-| **ETH** · Ethereum | $1,597.22 | ▼ -2.86% |
-| **SOL** · Solana | $60.07 | ▼ -1.66% |
-
-<sub>🕒 Updated 01 Jan 2027, 01:01 PM IST · Source: [CoinGecko](https://www.coingecko.com) · auto-updated hourly by GitHub Actions</sub>
-
-<!-- TICKER:END -->
-
-<sub>Live BTC · ETH · SOL prices, refreshed by [`ticker/update.py`](ticker/update.py).</sub>
-
----
-
-<a id="technology"></a>
-
-## Technology
-
-`Python` · `JavaScript` · `HTML / CSS` · `Android` · `AI APIs` · `Telegram Bots` · `GitHub Actions` · `Vercel`
-
-<a id="philosophy"></a>
-
-## Philosophy
-
-> **Design with intent. Build with precision. Ship with pride.**
-
-<div align="center">
-
-**XYVARA LABS** — *Where ideas become intelligent products.*
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:0b1226&height=120&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:0b1226&height=100&section=footer" width="100%" alt="" />
 
 </div>
