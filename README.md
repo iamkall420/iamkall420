@@ -4,7 +4,6 @@
 
 **Independent product studio — AI tools, Android apps and automation, shipped free.**
 
-[![Website](https://img.shields.io/badge/Website-xyvara--labs.vercel.app-7c3aed?style=for-the-badge)](https://xyvara-labs.vercel.app)
 [![Follow](https://img.shields.io/badge/Follow-%40xyvara-22d3ee?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xyvara)
 
 <img src="https://komarev.com/ghpvc/?username=xyvara&color=7c3aed&style=flat-square&label=Profile+Views" alt="Profile Views" />
