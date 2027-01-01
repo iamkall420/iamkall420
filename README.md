@@ -64,3 +64,20 @@ We ship a new free tool or repo every day. Paid tools made free where we can, re
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:7c3aed,100:0b1226&height=100&section=footer" width="100%" alt="" />
 
 </div>
+
+---
+
+<!-- DAILY:START -->
+## 🌅 Daily at Xyvara Labs
+
+**Saturday, 02 January 2027 (IST)**
+
+### 🛠️ AI Tool of the Day: [Aider](https://github.com/Aider-AI/aider)
+
+AI pair programming right inside your terminal.
+
+> "Talk is cheap. Show me the code."
+> — *Linus Torvalds*
+
+<sub>Updated automatically every day by [`daily/update.py`](daily/update.py) — real tools, real links, no filler.</sub>
+<!-- DAILY:END -->
