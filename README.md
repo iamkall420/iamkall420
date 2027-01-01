@@ -12,6 +12,11 @@
 
 ## Featured Work
 
+### [APIForge](https://github.com/xyvara/api-forge) — 115 free APIs, ready to run
+115 free APIs in one place, no key needed to get started, $0. Browse by category, run any API live in your browser, copy curl or fetch. Every endpoint live-tested.
+
+[![Try APIForge](https://img.shields.io/badge/Try-APIForge-0b1226?style=for-the-badge)](https://xyvara-api-forge.vercel.app)
+
 ### [UNDERTEXT](https://github.com/xyvara/undertext) — see what your agent reads
 Paste a SKILL.md, README or issue and get a grade A–F. Reveals invisible Unicode payloads, hidden HTML text and Base64 blobs before your agent follows them. 100% in your browser.
 
