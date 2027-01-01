@@ -5,6 +5,7 @@
 **Independent product studio — AI tools, Android apps and automation, shipped free.**
 
 [![Follow](https://img.shields.io/badge/Follow-%40xyvara-22d3ee?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xyvara)
+[![Official Website](https://img.shields.io/badge/Official%20Website-xyvaralabs.cv-0b1226?style=for-the-badge&logo=vercel&logoColor=white)](https://xyvaralabs.cv)
 
 <img src="https://komarev.com/ghpvc/?username=xyvara&color=7c3aed&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
@@ -49,6 +50,8 @@ Drop a bank statement CSV and see recurring charges, monthly burn, silent price 
 | [CI Burn](https://ci-burn.vercel.app) | Paste a GitHub Actions workflow, see the monthly burn |
 
 ## The Studio
+
+**Official Website:** [xyvaralabs.cv](https://xyvaralabs.cv) — our main website.
 
 We ship a new free tool or repo every day. Paid tools made free where we can, real problems only, everything tested before it goes live.
 
