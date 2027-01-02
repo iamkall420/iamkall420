@@ -47,6 +47,7 @@ A big, clear timer for paramedics and nurses. Tap each beat or breath, and the r
 
 | Product | What it is |
 |---|---|
+| [EARTH 616](https://xyvara-earth.vercel.app) | Real-colour particle Earth — Delhi to 87 capitals, real day/night, Milky Way gyro background |
 | [Xyvara Chess](https://xyvara-chess.vercel.app) | Luxury 3D Staunton chess in the browser |
 | [Gravity Breaker](https://xyvara-breakout.vercel.app) | Breakout with levels, boss bricks and upgrades |
 | [MindReader X](https://xyvara.github.io/mini-akinator-game/) | Think of a character, the genie guesses it |
