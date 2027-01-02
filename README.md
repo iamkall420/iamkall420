@@ -50,7 +50,6 @@ A big, clear timer for paramedics and nurses. Tap each beat or breath, and the r
 | [Xyvara Chess](https://xyvara-chess.vercel.app) | Luxury 3D Staunton chess in the browser |
 | [Gravity Breaker](https://xyvara-breakout.vercel.app) | Breakout with levels, boss bricks and upgrades |
 | [MindReader X](https://xyvara.github.io/mini-akinator-game/) | Think of a character, the genie guesses it |
-| [Chaos Snake](https://chaos-snake.vercel.app) | Snake where the controls keep twisting |
 | [QR Studio](https://xyvara-qr.vercel.app) | Create and customise QR codes in seconds |
 
 ## The Studio
