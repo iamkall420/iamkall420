@@ -47,7 +47,6 @@ Drop a bank statement CSV and see recurring charges, monthly burn, silent price 
 | [MindReader X](https://xyvara.github.io/mini-akinator-game/) | Think of a character, the genie guesses it |
 | [Chaos Snake](https://chaos-snake.vercel.app) | Snake where the controls keep twisting |
 | [QR Studio](https://xyvara-qr.vercel.app) | Create and customise QR codes in seconds |
-| [CI Burn](https://ci-burn.vercel.app) | Paste a GitHub Actions workflow, see the monthly burn |
 
 ## The Studio
 
