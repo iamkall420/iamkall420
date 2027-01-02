@@ -38,6 +38,11 @@ Drop a bank statement CSV and see recurring charges, monthly burn, silent price 
 
 [![Try RenewScope](https://img.shields.io/badge/Try-RenewScope-0b1226?style=for-the-badge)](https://renewscope.vercel.app)
 
+### VitalWindow — count pulse and breathing in 15 seconds
+A big, clear timer for paramedics and nurses. Tap each beat or breath, and the rate is worked out for you. No login, works on any phone. A counting aid, not a medical device.
+
+[![Try VitalWindow](https://img.shields.io/badge/Try-VitalWindow-0b1226?style=for-the-badge)](https://xyvara-vital-window.vercel.app)
+
 ## Also Live
 
 | Product | What it is |
@@ -64,19 +69,3 @@ We ship a new free tool or repo every day. Paid tools made free where we can, re
 
 </div>
 
----
-
-<!-- DAILY:START -->
-## 🌅 Daily at Xyvara Labs
-
-**Saturday, 02 January 2027 (IST)**
-
-### 🛠️ AI Tool of the Day: [Aider](https://github.com/Aider-AI/aider)
-
-AI pair programming right inside your terminal.
-
-> "Talk is cheap. Show me the code."
-> — *Linus Torvalds*
-
-<sub>Updated automatically every day by [`daily/update.py`](daily/update.py) — real tools, real links, no filler.</sub>
-<!-- DAILY:END -->
